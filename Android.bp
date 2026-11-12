@@ -4,7 +4,7 @@
 
 soong_namespace {
     imports: [
-        "device/xiaomi/miuicamera-marble",
+        "device/xiaomi/miuicamera-diting",
     ],
 }
 
