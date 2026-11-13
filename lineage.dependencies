@@ -4,6 +4,21 @@
     "target_path": "hardware/xiaomi"
   },
   {
+    "repository": "diting",
+    "target_path": "vendor/xiaomi/diting",
+    "branch": "vendor"
+  },
+  {
+    "repository": "diting",
+    "target_path": "device/xiaomi/miuicamera-diting",
+    "branch": "device-miuicamera"
+  },
+  {
+    "repository": "diting",
+    "target_path": "vendor/xiaomi/miuicamera-diting",
+    "branch": "vendor-miuicamera"
+  },
+  {
     "repository": "platform_kernel_xiaomi_diting",
     "target_path": "kernel/xiaomi/diting",
     "branch": "17"

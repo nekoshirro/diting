@@ -11,6 +11,7 @@ VENDOR_SECURITY_PATCH := 2026-08-01
 
 # Inherit from the proprietary version
 include vendor/xiaomi/diting/BoardConfigVendor.mk
+-include device/xiaomi/miuicamera-diting/BoardConfig.mk
 
 # A/B
 AB_OTA_PARTITIONS += \
